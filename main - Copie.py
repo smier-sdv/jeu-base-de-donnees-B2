@@ -520,8 +520,16 @@ def afficher_leaderboard_joueur(db, player):
 # - Ennemi(s) de la vague
 # - Stats de l'ennemi / des ennemis
 # - Quel est le prochain personnage qui attaque
+# Placer ces informations dans un fichier de sauvegarde.
+
 
 # Charger une partie
+# Récupérer le fichier de sauvegarde
+# Rétablir l'état du jeu avec:
+# - Le numéro de la vague
+# - Equipe avec les stats
+# - L'ennemi actuel et ses stats
+# - Quel est le prochain peronnage qui attaque
 
 
 main()
