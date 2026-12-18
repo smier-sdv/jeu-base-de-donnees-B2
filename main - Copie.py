@@ -512,7 +512,9 @@ def afficher_leaderboard_joueur(db, player):
 	afficher_scores(scores)
 
 
-# sauvegarde et reprise de partie (saves)
+# sauvegarde et reprise de partie 
+# Les parties sont automatiques donc il faudrait une opportunité pour faire pause
+
 # éléments à sauvegarder :
 # - Numéro de vague actuelle
 # - Composition de l'équipe 
